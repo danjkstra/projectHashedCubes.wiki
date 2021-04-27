@@ -4,39 +4,39 @@ I am looking to build a cleaner, working version of hashed cubes project, that w
 ## Functional Requirements
 
 Must Have:
+* a way for the user to input their data
+* a temp storage while we build the hashed cubes
 * a working interactive Map window similar to that of the parent project
 * heat map based visuals in the map window
 * a data structure called hashed cubes
 * graphs, charts and other visual information stats with real time updates?
-* the back end data structures and algorithms must match or exceed the parent project ones 
+* the back end data structures and algorithms must match parent project ones 
 * complete set of testing including how to run them
 
 Should Have:
-* the ability to select different maps (ie global world, different countries)
 * a complete wiki/docs that outline how to modify parts if needed (this wiki)
 * working on both linux and windows
 * the data structure and gui as apis that can be ported to other projects
 * benchmarking for memory and time taken throughout the program
 
+## Non-Functional Requirements
+
+Must Have:
+* the input method should accommodate a few different formats converging all to one we can use similar to the parent project
+* 
+
+Should Have:
+* 
+
+## Improvements
 
 Could Have:
+* a GUI the looks nicer menus that look nice etc etc
+* the ability to select different maps (ie global world, different countries)
 * the ability to choose continents or only x,y,z countries.
 * the ability to self install and compile
 * self optimizing schema construction 
 * a port for web based 
-
-
-## Non-Functional Requirements
-
-Must Have:
-
-Should Have:
-
-Could Have:
-
-## Improvements
-
-Should Have:
 
 Could Have:
 
@@ -47,15 +47,8 @@ Project Description:
 
 
 should have:
-* updated gui interface to look nicer, and maintainable 
 * cleaner set of code with a standard to follow 
-* clean instructions of tests and running the program
 
-
-could have:
-* world map or multiple countries that are selectable 
-* the ability to self install
-* optimal schema construction
 
 technology:
 * C++
