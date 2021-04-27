@@ -5,6 +5,8 @@ Must have:
 * a working gui interface similar to the parent project
 * working heat maps that are interactive 
 * the underlaying code base specifically the data structure and algorithm of hashed cube it self must be on par or exceed time complexity and space complexity
+
+
 * complete set of documents to explain and describe what is going on
 * complete set of testing
 
