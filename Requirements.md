@@ -9,12 +9,14 @@ Must Have:
 * a data structure called hashed cubes
 * graphs, charts and other visual information stats with real time updates?
 * the back end data structures and algorithms must match or exceed the parent project ones 
+* complete set of testing including how to run them
 
 Should Have:
 * the ability to select different maps (ie global world, different countries)
 * a complete wiki/docs that outline how to modify parts if needed (this wiki)
 * working on both linux and windows
 * the data structure and gui as apis that can be ported to other projects
+* benchmarking for memory and time taken throughout the program
 
 
 Could Have:
@@ -42,14 +44,6 @@ Could Have:
 
 
 Project Description:
-
-Must have:
-* license included in the other repo
-* a working gui interface similar to the parent project
-* working heat maps that are interactive 
-* the underlaying code base specifically the data structure and algorithm of hashed cube it self must be on par or exceed time complexity and space complexity
-* complete set of documents to explain and describe what is going on
-* complete set of testing
 
 
 should have:
