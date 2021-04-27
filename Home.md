@@ -7,5 +7,5 @@
 2. [Design](https://github.com/danjkstra/projectHashedCubes/wiki/Design)
     * [Actors](https://github.com/danjkstra/projectHashedCubes/wiki/Design#actors)
     * [Scenarios](https://github.com/danjkstra/projectHashedCubes/wiki/Design#scenarios)
-    * [Use cases]
+    * [Use cases](https://github.com/danjkstra/projectHashedCubes/wiki/Design#use-cases)
      
