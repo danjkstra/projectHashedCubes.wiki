@@ -47,14 +47,6 @@ Could Have:
 
 
 
-
-Project Description:
-
-
-should have:
-* cleaner set of code with a standard to follow 
-
-
 technology:
 * C++
 * boost c++
