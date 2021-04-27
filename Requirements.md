@@ -1,9 +1,10 @@
 ## Product Description
+I am looking to build a cleaner, working version of hashed cubes project, that will provide some upgrades to the finished application. Users should be able to input their own data were the app will compile then run allowing them to interact with the map and preform queries to show visual data. this would be done through heat maps and graphs. The over all goal of this project is to separate the gui components and the data structures to allow them to work together while being able to port them to other problems.
 
 ## Functional Requirements
 Must Have:
 * a working interactive Map window similar to that of the parent project
-* heat map based visuals to the map
+* heat map based visuals in the map window
 * a data structure called hashed cubes
 * graphs, charts and other visual information stats with real time updates?
 * the back end data structures and algorithms must match or exceed the parent project ones 
