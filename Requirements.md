@@ -38,11 +38,7 @@ Should Have:
 
 Could Have:
 
-## Actors
 
-## Scenarios
-
-### Use Cases
 
 
 Project Description:
