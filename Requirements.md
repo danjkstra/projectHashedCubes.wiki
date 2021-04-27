@@ -38,7 +38,6 @@ Could Have:
 
 ### Use Cases
 
-# UML Diagram
 
 Project Description:
 
