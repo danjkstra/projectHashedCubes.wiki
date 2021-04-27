@@ -10,8 +10,12 @@ Must have:
 
 should have:
 * updated gui interface to look nicer, and maintainable 
-* 
+* cleaner set of code with a standard to follow 
+* clean instructions of tests and running the program
+
 
 could have:
 * world map or multiple countries that are selectable 
+* the ability to self install
+* optimal schema construction
 
