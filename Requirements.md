@@ -23,10 +23,12 @@ Should Have:
 
 Must Have:
 * the input method should accommodate a few different formats converging all to one we can use similar to the parent project
+* our temp storage will either be a data base that ties into input otherwise we have a custom one with out own method 
 * 
 
 Should Have:
 * 
+* until I find a better way to code the benchmarks they will run similar to the parent project
 
 ## Improvements
 
