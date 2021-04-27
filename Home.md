@@ -5,4 +5,7 @@
     * [non-Functional Requirements](https://github.com/danjkstra/projectHashedCubes/wiki/Requirements#non-functional-requirements)  
     * [Improvements](https://github.com/danjkstra/projectHashedCubes/wiki/Requirements#improvements)
 2. [Design](https://github.com/danjkstra/projectHashedCubes/wiki/Design)
-    * []
+    * [Actors](https://github.com/danjkstra/projectHashedCubes/wiki/Design#actors)
+    * [Scenarios]
+    * [Use cases]
+     
