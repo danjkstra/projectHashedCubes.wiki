@@ -3,4 +3,5 @@
     * [Project Description](https://github.com/danjkstra/projectHashedCubes/wiki/Requirements#product-description)  
     * [Functional Requirements](https://github.com/danjkstra/projectHashedCubes/wiki/Requirements#functional-requirements)  
     * [non-Functional Requirements](https://github.com/danjkstra/projectHashedCubes/wiki/Requirements#non-functional-requirements)  
-    * 
+    * [Improvements](https://github.com/danjkstra/projectHashedCubes/wiki/Requirements#improvements)
+2. [Design]
