@@ -24,10 +24,13 @@ Should Have:
 Must Have:
 * the input method should accommodate a few different formats converging all to one we can use similar to the parent project
 * our temp storage will either be a data base that ties into input otherwise we have a custom one with out own method 
-* 
+* sorting will be part of the cube construction the default will be the languages default sort 
+* the option to sort scheme with different sort methods for cases where its more optimal to do so (will need to provide code but you will be shown were and what to do)
+* each of the components must have some tests tied to them to show the system works within reason
+
 
 Should Have:
-* 
+* a sufficient linux and windows check through code 
 * until I find a better way to code the benchmarks they will run similar to the parent project
 
 ## Improvements
