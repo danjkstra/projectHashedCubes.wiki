@@ -8,4 +8,9 @@
     * [Actors](https://github.com/danjkstra/projectHashedCubes/wiki/Design#actors)
     * [Scenarios](https://github.com/danjkstra/projectHashedCubes/wiki/Design#scenarios)
     * [Use cases](https://github.com/danjkstra/projectHashedCubes/wiki/Design#use-cases)
-     
+    * [Design Storyboards](https://github.com/danjkstra/projectHashedCubes/wiki/Design#design-storyboards)
+    * [Domain Models](https://github.com/danjkstra/projectHashedCubes/wiki/Design#domain-models)
+    * [Users Bots and Actions class diagram{remove user bots i think}](https://github.com/danjkstra/projectHashedCubes/wiki/Design#users-bots-and-actions-class-diagram)
+    * [General Class Diagrams](https://github.com/danjkstra/projectHashedCubes/wiki/Design#general-class-diagrams)
+    * [System Architecture](https://github.com/danjkstra/projectHashedCubes/wiki/Design#system-architecture)
+    * [System Architecture Diagrams](https://github.com/danjkstra/projectHashedCubes/wiki/Design#system-architecture-diagrams)
