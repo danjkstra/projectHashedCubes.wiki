@@ -20,7 +20,7 @@
 * gui api relaying commands to hashed cubes api 
 * (removed if unneeded) hashed cubes api gathering data from storage db
 * hashed cubes api relaying results to gui api 
-* researcher modifying map zoom lvl 
+* researcher modifying map zoom lvl   
 there is more but will add later
 
 ## Use Cases
