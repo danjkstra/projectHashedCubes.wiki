@@ -13,7 +13,14 @@
 ## Scenarios
 * researcher wants to add their data to the application
 * input api inputting the data into storage database 
-* hsaded cubes accessing the storage database for value based data
+* hashed cubes accessing the storage database for value based data
+* hashed cubes api feeding the computed data the the gui api
+* (remove if unneeded) gui api feeds data to the heatmaps and statistics api 
+* researcher will request 1 of a handful of queries to the gui api
+* gui api relaying commands to hashed cubes api 
+* (removed if unneeded) hashed cubes api gathering data from storage db
+* hashed cubes api relaying results to gui api 
+* researcher modifying map zoom lvl 
 
 ## Use Cases
 
