@@ -11,6 +11,9 @@
 
 
 ## Scenarios
+* researcher wants to add their data to the application
+* input api inputting the data into storage database 
+* hsaded cubes accessing the storage database for value based data
 
 ## Use Cases
 
