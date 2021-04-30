@@ -25,6 +25,16 @@ there is more but will add later
 
 ## Use Cases
 
+CaseNo 1: Ban user
+Actors: 
+goals:
+main task: 
+exceptions: 
+variations: 
+info required: 
+info produced:
+info desired:
+
 ## Design Storyboards
 
 ## Domain Models
