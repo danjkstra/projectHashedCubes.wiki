@@ -7,7 +7,7 @@
 
 * hashed cubes api: will be receiving and replying queries as well as interacting with the data base will probably communicate differently between the two 
 
-* external input api: (remove if uneeded) there might be an api we use to convert data 
+* input converter api: (remove if uneeded) there might be an api we use to convert data 
 
 
 ## Scenarios
@@ -23,9 +23,9 @@
 * researcher modifying map zoom lvl   
 there is more but will add later
 
-## Use Cases
+## Use Cases  
 
-CaseNo 1:  
+formatting 
 Actors:   
 goals: 
 main task:  
@@ -34,6 +34,20 @@ variations:
 info required:  
 info produced:  
 info desired:  
+
+
+CaseNo 1: researcher convert input  
+  Actors:        researcher, converter  
+  goals:         to prepare data to match the schema (and format it for db not sure if we do this or use own method)  
+  permissions:   need read perms to the file in its location, might need write perm to a tmp location  
+  preconditions: input file needs to be in predefined format(see section X more info), we need a schema to go off of, (needs to be complete maybe)  
+  main task:     researcher feeding files to converter to receive data in a format our program can use  
+  exceptions:    if researcher data already exists in sql db we probably good to go no conversion  
+  variations:    might find premade code for this problem that works for us (will note and use that instead)  
+  info required: input file format, file path, tmp file path, (missing something)  
+  info produced: success message, data, in correct format,  
+  info desired:  unsure  
+  
 
 ## Design Storyboards
 
