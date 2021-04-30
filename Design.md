@@ -42,12 +42,23 @@ CaseNo 1: researcher convert input
   permissions:   need read perms to the file in its location, might need write perm to a tmp location  
   preconditions: input file needs to be in predefined format(see section X more info), we need a schema to go off of, (needs to be complete maybe)  
   main task:     researcher feeding files to converter to receive data in a format our program can use  
-  exceptions:    if researcher data already exists in sql db we probably good to go no conversion  
-  variations:    might find premade code for this problem that works for us (will note and use that instead)  
+  exceptions:    none yet  
+  variations:    if researcher data already exists in sql db we probably good to go no conversion, might already exist(will add note if i find)  
   info required: input file format, file path, tmp file path, (missing something)  
   info produced: success message, data, in correct format,  
   info desired:  unsure  
-  
+
+CaseNo 2: researcher starts HC construction  
+  Actors:        researcher, hashed cubes api  
+  goals:         to construct the HC data structure  
+  permissions:   HC api needs perms to read the storage data(db access or file access)  
+  preconditions: need schema, input data needs to match schema format(run caseno1 to ensure this)  
+  main task:     the HC api will take the data and begin constructing the HC data structure, memory alloc, sorting pivots etc etc  
+  exceptions:    fails on schema to data format mismatch, not having perms, 
+  variations:      
+  info required: schema, need more i think  
+  info produced: success message, progress bar??  
+  info desired:  unsure  
 
 ## Design Storyboards
 
